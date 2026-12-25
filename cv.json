@@ -1,12 +1,13 @@
 {
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Abdoulaye Abdelaziz",
-    "label": "Junior Full Stack Developer",
-    "image": "/public/aziz_avatar.jpg.PNG",
+    "label": "Ingénieur Informatique & Développeur Full-Stack IA",
+    "image": "",
     "email": "abdoulayeabdelaziz94@gmail.com",
-    "phone": "+235 68 11 12 04",
-    "url": "",
-    "summary": "Ingénieur informatique passionné par le développement de sites web des applications et la résolution de problèmes techniques. Mon ambition est de mettre une solution informatique efficaces, simples et adaptable aux besoin.",
+    "phone": "(+235) 66 04 12 23 / 93 29 23 31",
+    "url": "https://github.com/Abdelaziz00235",
+    "summary": "Ingénieur informatique et développeur Full-Stack diplômé d'un Master en Système d'Information et Génie Logiciel. Double expertise en conception d'architectures logicielles modernes (SaaS multi-tenant, Web/PWA, intégration d'agents IA) et en administration d'infrastructures réseaux et Data Centers acquise au sein de grands groupes bancaires et télécoms. Rigoureux et orienté innovation, je conçois des solutions numériques intelligentes, sécurisées et adaptées aux enjeux métiers.",
     "theme": "blue",
     "location": {
       "address": "",
@@ -20,448 +21,291 @@
         "network": "GitHub",
         "username": "Abdelaziz00235",
         "url": "https://github.com/Abdelaziz00235"
-      },
-      {
-        "network": "LinkedIn",
-        "username": "Abdoulaye ABDELAZIZ",
-        "url": "https://www.linkedin.com/in/abdoulaye-abdelaziz-564553b6/"
       }
     ]
   },
   "work": [
     {
-      "name": "OUMAL-KHER HOLDING",
-      "position": "Développeur Informatique",
-      "location_type": "",
-      "location": "N'Djamena - Tchad",
-      "url": "#",
-      "startDate": "2018",
-      "endDate": "2019",
-      "summary": "Conception et réalisation d'une application de gestion de stock, Architecture de l’application ",
-      "highlights": [
-        ""
-      ],
-      "responsibilities": [
-        
-        " Conception et réalisation d'une application de gestion de stock :(Définition et analyse du besoin, les fonctions principale d’un gestionnaire de stock et Définition des utilisateurs du système)",
-        " Architecture de l’application :(MySQL,HTML, CSS, JAVASCRYPT, PHP) ",
-        " Maintenance et amélioration :(Corriger les bugs et assistance utilisateur)" 
-
-      ],
-      
-      "skills": [
-        "MySQL",
-        "HTML",
-        "CSS",
-        "JAVASCRIPT" 
-      ]
-    },
-    {
-      "name": "ASSOCIATION AMELIORONS NOTRE CADRE DE VIE",
-      "position": "Développeur Web ",
-      "location_type": "",
-      "location": "N'Djamena - Tchad",
-      "url": "#",
-      "startDate": "20-08-2017",
-      "endDate": "10-10-2019",
-      "summary": "Conception et réalisation d'un web vitrine de l’association",
-      "highlights": [
-        ""
-      ],
-      "responsibilities": [
-        "Identifiez les besoins du site vitrine",
-        "Identifiez les audience cible", 
-        "Conception technique : HTML, CSS, JAVASCRYPT, PHP, WORDPRESS",
-        "Déploiement et maintenance : Hébergement, assurer la maintenance."  
-      ],
-      "achievements": [],
-      "skills": [
-        
-        "HTML",
-        "CSS",
-        "JAVASCRIPT",
-        "PHP",
-        "Wordpress",
-        "MySQL"
-      ]
-    },
-    {
-      "name": "Société Civile Immobilière Malack",
-      "position": "Administrateur de Base de Données  ",
-      "location_type": "",
-      "location": "N'Djamena - Tchad",
-      "url": "#",
-      "startDate": "20-08-2017",
-      "endDate": "10-10-2019",
-      "summary": "Gestion et maintenance des bases de données de l'entreprise.",
-      "highlights": [],
-      "responsibilities": [
-        "Modélisation et Normalisation (structure logique de données, amélioration d’intégrité)",
-        "Sécurité, sauvegarde et récupération de données.",
-        "Surveillance et Maintenance"
-      ],
-      "achievements": [],
-      "skills": [
-        
-        "ACCESS", 
-        "MySQL"
-      ]
-    },
-    {
-      "name": "ETABLISSEMENT GECIMEX",
-      "position": "Chef Service Commercial",
-      "location_type": "",
-      "location": "N'Djamena - Tchad",
-      "url": "#",
-      "startDate": "2020-01-02",
-      "endDate": "2021-01-02",
-      "summary": "Conception et réalisation d'un web vitrine de l’association",
-      "highlights": [
-        ""
-      ],
-      "responsibilities": [
-        "Supervision et motivation de l'équipe de vente pour assurer une performance optimale.",
-        "Développement et entretien de relations solides avec les clients clés."
-      ],
-      "achievements": [],
-      "skills": [
-        
-        "HTML",
-        "CSS",
-        "JAVASCRIPT",
-        "PHP",
-        "Wordpress",
-        "MySQL"
-      ]
-    },
-    {
-      "name": "CHAD SUPPLIERS & COMMERCIAL SERVICES",
-      "position": "Chef Service Personnel ",
-      "location_type": "",
-      "location": "N'Djamena - Tchad",
-      "url": "#",
-      "startDate": "2021-01-02",
-      "endDate": "2022-01-02",
-      "summary": "Conception et réalisation d'un web vitrine de l’association",
-      "highlights": [
-        ""
-      ],
-      "responsibilities": [
-        "Gestion et résolution des conflits au sein de l’entreprise.",
-        "Facilitation de la communication entre la direction et les employés."
-      ],
-      "achievements": [],
-      "skills": [
-        
-        "HTML",
-        "CSS",
-        "JAVASCRIPT",
-        "PHP",
-        "Wordpress",
-        "MySQL"
-      ]
-    },
-    {
-      "name": "ASSOCIATION D’APPUIS POUR LE DÉVELOPPEMENT DURABLE AADD",
-      "position": "Trésorier",
-      "location_type": "",
-      "location": "N'Djamena - Tchad",
-      "url": "#",
-      "startDate": "2020-01-02",
-      "endDate": "2021-01-02",
-      "summary": "Gestion des comptes de l'association",
-      "highlights": [
-        ""
-      ],
-      "responsibilities": [
-        "Enregistrement de toutes les transactions financières, maintien les registres de recettes et le dépenses.",
-        "Préparation et présentation de budget annuel.",
-        "Rapports financiers",
-        "Gestion de collecte de Fonds et des paiements"
-
-      ],
-      "achievements": [],
-      "skills": [
-        "Microsft Word",
-        "Microsft Excel",
-        "Microsft PowerPoint" 
-      ]
-    },
-    {
       "name": "GEBIS INTERNATIONAL",
       "position": "Assistant du Directeur Général",
-      "location_type": "",
-      "location": "N'Djamena - Tchad",
-      "url": "#",
-      "startDate": "2023-01-02",
-      "endDate": null,
-      "summary": "Gestion de l'agenda, organisation des réunions, correspondance et déplacements du Directeur. Assistance dans le suivi et la gestion des projets stratégiques de l'entreprise.",
-      "highlights": [],
-      "responsibilities": [
-        "Planifier, organiser les réunions et les déplacements et les rendez-vous.",
-        "Assurer la communication entre le Directeur et les partenaire internes.",
-        "Collecter et analyser des données pour fournir des informations pertinentes."
-      ], 
-      "skills": [
-        "Microsft Word",
-        "Microsft Excel",
-        "Microsft PowerPoint" 
-      ]
-    } 
-  ],
-   
-  "education": [
-    {
-      "institution": "IUC | Institut Universitaire de la Cote",
-      "url": "https://myiuc.com/produit/m-pro-systeme-dinformation-et-genie-logiciel/",
-      "area": "SYSTEME D’INFORMATION ET GENIE LOGICIEL",
-      "studyType": "Master",
-      "startDate": "2018",
-      "endDate": "2019", 
-      "courses": [
-        "SYSTEME D’INFORMATION",
-        "GENIE LOGICIEL"
+      "url": "",
+      "startDate": "2023-01-12",
+      "endDate": "2025-08-02",
+      "summary": "Pilotage stratégique et coordination exécutive auprès de la Direction Générale.",
+      "highlights": [
+        "Assister la Direction Générale dans le pilotage, le suivi opérationnel et la coordination des projets stratégiques de l'entreprise.",
+        "Organiser et superviser l'agenda exécutif, les réunions de direction et les relations avec les partenaires institutionnels."
       ]
     },
     {
-      "institution": "ondokuz mayıs üniversitesi",
-      "url": "https://bil-muhendislik.omu.edu.tr/tr/egitim/yueksek-lisans",
-      "area": "Yüksek Lisans",
-      "studyType": "Yüksek Lisans",
-      "startDate": "2017-10-01",
-      "endDate": "2018-08-03", 
+      "name": "Ecobank Tchad (ETD)",
+      "position": "Stagiaire Opérations & Technologie (IT)",
+      "url": "",
+      "startDate": "2024-01-01",
+      "endDate": "2024-06-30",
+      "summary": "Support réseaux, applicatif et assistance Data Center au sein d'une filiale bancaire panafricaine.",
+      "highlights": [
+        "Assurer l'assistance réseaux et applicative au sein du département Opérations et Technologie.",
+        "Participer à la maintenance et à l'assistance opérationnelle du Data Center.",
+        "Déployer, installer et configurer les nouveaux postes de travail pour les collaborateurs."
+      ]
+    },
+    {
+      "name": "United Bank for Africa (UBA Tchad)",
+      "position": "Stagiaire Support Informatique",
+      "url": "",
+      "startDate": "2024-07-01",
+      "endDate": "2024-08-31",
+      "summary": "Assistance technique et déploiement d'environnements utilisateurs.",
+      "highlights": [
+        "Fournir un support technique de proximité aux utilisateurs et résoudre les incidents matériels et logiciels.",
+        "Assurer l'installation, le paramétrage et la mise en service des postes de travail."
+      ]
+    },
+    {
+      "name": "Gecimex",
+      "position": "Chef de Service Commercial",
+      "url": "",
+      "startDate": "2020-01-06",
+      "endDate": "2022-12-31",
+      "summary": "Direction commerciale, encadrement d'équipe et développement grands comptes.",
+      "highlights": [
+        "Élaborer et déployer les plans d'action commerciaux afin d'atteindre les objectifs de croissance et de chiffre d'affaires.",
+        "Encadrer, former et évaluer l'équipe commerciale ; conduire les négociations stratégiques et fidéliser les clients."
+      ]
+    },
+    {
+      "name": "Oum Alkheir Holding",
+      "position": "Chef de Service Informatique",
+      "url": "",
+      "startDate": "2018-02-05",
+      "endDate": "2020-12-31",
+      "summary": "Administration des infrastructures IT, développement interne et sécurité des données.",
+      "highlights": [
+        "Administrer les infrastructures informatiques : maintenir la disponibilité des serveurs, réseaux et logiciels de gestion immobilière.",
+        "Superviser le développement et l'évolution des outils numériques et plateformes internes.",
+        "Mettre en œuvre des protocoles de sécurité des données et assurer la conformité des informations sensibles.",
+        "Piloter les prestataires technologiques et assurer la formation ainsi que le support technique des équipes."
+      ]
+    },
+    {
+      "name": "Millicom Tchad (Tigo)",
+      "position": "Stagiaire Administration & Bases de Données (Tigo-Cash)",
+      "url": "",
+      "startDate": "2015-07-01",
+      "endDate": "2015-09-30",
+      "summary": "Gestion des bases de données des services financiers mobiles.",
+      "highlights": [
+        "Assister l'administration et la gestion des bases de données des services financiers mobiles (Tigo-Cash / Mobile Finance Service)."
+      ]
+    },
+    {
+      "name": "Société des Télécommunications du Tchad (Sotel-Tchad)",
+      "position": "Stagiaire Réseaux & Systèmes",
+      "url": "",
+      "startDate": "2015-01-01",
+      "endDate": "2015-06-30",
+      "summary": "Supervision réseaux et gestion des accès Internet.",
+      "highlights": [
+        "Assurer la supervision des réseaux, la gestion des systèmes de services et le provisionnement d'accès Internet."
+      ]
+    },
+    {
+      "name": "Centre de Formation Professionnelle Pluridisciplinaire (CFPP)",
+      "position": "Stagiaire Développeur d'Applications (Fin de Licence)",
+      "url": "",
+      "startDate": "2014-06-01",
+      "endDate": "2014-08-31",
+      "summary": "Développement logiciel de gestion administrative.",
+      "highlights": [
+        "Concevoir et développer une application de gestion administrative pour le CFPP."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Association d'Appui pour le Développement Durable (AADD)",
+      "position": "Trésorier",
+      "url": "",
+      "startDate": "2023-01-01",
+      "endDate": "",
+      "summary": "Gestion financière, élaboration du budget annuel et suivi des subventions.",
+      "highlights": [
+        "Superviser et gérer les comptes de l'association, élaborer le budget annuel et suivre son exécution.",
+        "Suivre les dons, cotisations des membres et subventions."
+      ]
+    },
+    {
+      "organization": "Association Améliorons Notre Cadre de Vie",
+      "position": "Développeur Web",
+      "url": "",
+      "startDate": "2019-01-01",
+      "endDate": "2019-12-31",
+      "summary": "Conception, réalisation et maintenance du site web de l'association.",
+      "highlights": [
+        "Conception, réalisation et maintenance du site web officiel de l'association."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Institut Universitaire de la Côte (Douala, Cameroun)",
+      "url": "",
+      "area": "Système d'Information et Génie Logiciel",
+      "studyType": "Master 1",
+      "startDate": "2019-09-01",
+      "endDate": "2020-07-31",
+      "score": "",
       "courses": []
-    } ,
+    },
     {
       "institution": "Université Gaston Berger de Saint-Louis (Sénégal)",
-      "url": "https://www.ugb.sn/fr",
-      "area": "Genie en Informatique ",
-      "studyType": "Licence Pro en Informatique",
+      "url": "",
+      "area": "Informatique — Spécialité Génie Informatique",
+      "studyType": "Licence",
       "startDate": "2011-10-01",
-      "endDate": "2014-07-28", 
+      "endDate": "2014-07-31",
+      "score": "",
       "courses": []
-    } ,
-    
+    },
     {
-      "institution": "Lycée Felix Éboué de N’Djamena. (Tchad )", 
-      "area": "Baccalauréat de I'Enseignerrrent du Sccond Degré Serie Scientifique(Équivalent DEC pré-universitaire)",
-      "studyType": "Baccalauréat(Pré-Universitaire)",
-      "startDate": "2008-10-01",
-      "endDate": "2011-07-05", 
+      "institution": "Lycée Félix Éboué de N'Djamena (Tchad)",
+      "url": "",
+      "area": "Série D (Scientifique)",
+      "studyType": "Baccalauréat",
+      "startDate": "2010-09-01",
+      "endDate": "2011-07-31",
+      "score": "",
       "courses": []
     }
   ],
-  "certificates": [ ],
   "skills": [
     {
-      "name": "Figma",
-      "level": "Beginner",
+      "name": "Intelligence Artificielle & Agents",
+      "level": "Avancé",
       "keywords": [
-        "Design",
-        "UI"
+        "Intégration API LLM",
+        "Agents IA (OpenCode, Google Stitch)",
+        "Prompt Engineering",
+        "Automatisation de workflows IA"
       ]
     },
     {
-      "name": "Gitlab",
-      "level": "Intermediate",
+      "name": "Langages de programmation",
+      "level": "Avancé",
       "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
+        "Python",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "PHP",
+        "C#",
+        "Java",
+        "C++",
+        "SQL / PL/SQL",
+        "HTML5 / CSS3"
       ]
     },
     {
-      "name": "HTML",
-      "level": "Intermediate",
+      "name": "Frameworks & Web Moderne",
+      "level": "Avancé",
       "keywords": [
-        "Web Development",
-        "Frontend"
+        "Laravel",
+        "Django",
+        "React",
+        "Vite (PWA / Offline-First)",
+        "Astro",
+        "Tailwind CSS",
+        ".NET / ASP.NET Core",
+        "WordPress"
       ]
     },
     {
-      "name": "CSS",
-      "level": "Intermediate",
+      "name": "Bases de données & Cloud",
+      "level": "Avancé",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Responsive Design"
+        "PostgreSQL",
+        "MySQL",
+        "Microsoft SQL Server",
+        "Oracle",
+        "IndexedDB"
       ]
     },
     {
-      "name": "JavaScript",
-      "level": "Intermediate",
+      "name": "Systèmes, Réseaux & DevOps",
+      "level": "Intermédiaire / Avancé",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "Fullstack"
+        "Linux (Ubuntu, Kali)",
+        "Windows Server",
+        "macOS",
+        "Docker",
+        "Nginx",
+        "Git / GitHub",
+        "Data Center"
       ]
     },
     {
-      "name": "Tailwind",
-      "level": "Beginner",
+      "name": "Architecture & Sécurité",
+      "level": "Avancé",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "CSS Framework",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "TypeScript",
-      "level": "Beginner",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "JavaScript Superset"
-      ]
-    },
-    {
-      "name": "Node",
-      "level": "Beginner",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "JavaScript",
-        "Server"
-      ]
-    },
-    {
-      "name": "MySQL",
-      "level": "Intermediate",
-      "keywords": [
-        "Databases",
-        "SQL",
-        "Data Storage",
-        "Backend"
-      ]
-    },
-    {
-      "name": "Git",
-      "level": "Beginner",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
-      ]
-    },
-    {
-      "name": "GitHub",
-      "level": "Intermediate",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code",
-        "Git"
-      ]
-    },
-    {
-      "name": "Next.js",
-      "level": "Beginner",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
-    },
-    {
-      "name": "React",
-      "level": "Beginner",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Django",
-      "level": "Intermediate",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Python Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Ruby-on rails",
-      "level": "Beginner",
-      "keywords": [
-        "Web Development",
-        "Frontend", 
-        "UI"
+        "Architecture Multi-tenant SaaS",
+        "API RESTful",
+        "JWT / MFA / RBAC",
+        "UML / MERISE",
+        "Agile / Scrum"
       ]
     }
   ],
   "languages": [
     {
-      "language": "Arabe",
-      "fluency": "UPPER INTERMEDIATE"
-    },
-    {
-      "language": "Anglais",
-      "fluency": "ELEMENTARY"
-    },
-    {
       "language": "Français",
-      "fluency": "MASTERY"
+      "fluency": "Courant (langue de travail)"
+    },
+    {
+      "language": "Arabe",
+      "fluency": "Courant"
     },
     {
       "language": "Turc",
-      "fluency": "ADVANCED"
+      "fluency": "Courant"
     },
     {
-      "language": "Spanish",
-      "fluency": "BEGINNER"
-    } 
-  ],
-
-  "interests": [
-    {
-      "name": "Technology",
-      "keywords": [
-        "AI(artificial intelligence)",
-        "Blockchain",
-        "Data science", 
-        "cloud computing",
-        "cyber security",
-        "coding",
-        "Design"
-      ]
+      "language": "Anglais",
+      "fluency": "Intermédiaire / Technique"
     }
-  ], 
+  ],
   "projects": [
     {
-      "name": "Gestion de Stock",
-      "isActive": false,
-      "description": "Conception et réalisation d'une application pour la gestion de stock pour la société OUMAL-KHER HOLDING.",
-      "highlights": [ "MySQL, HTML, CSS, JAVASCRIPT"]
-      
-    },
-    {
-      "name": "site vitrine",
-      "isActive": false,
-      "description": "Conception, réalisation et maintenance du site vitrine de l'association AMELIORONS NOTRE CADRE DE VIE.",
-      "highlights": [ "HTML, CSS, JAVASCRIPT, PHP, Wordpress, MySQL" ] 
-    },
-    {
-      "name": "Gestion Administrative du CFPP",
+      "name": "AzizPharma",
       "isActive": true,
-      "description": "Conception et réalisation d'une application pour la gestion administrative du Centre de Formation Professionnelle Pluridisciplinaire (CFPP).",
-      "highlights": ["HTML, CSS, JAVASCRIPT, PHP"] 
+      "description": "Plateforme de gestion pharmaceutique et distribution (Pharmacie & Répartiteurs) avec architecture Offline-First (PWA), authentification sécurisée (JWT, MFA, RBAC), audit et sauvegardes chiffrées.",
+      "highlights": [
+        "Architecture Web / PWA Offline-First (React, TypeScript, Vite)",
+        "Sécurité avancée : JWT avec rotation de tokens, MFA et contrôle d'accès RBAC",
+        "Journalisation d'audit et sauvegardes chiffrées"
+      ],
+      "url": "https://github.com/Abdelaziz00235"
     },
     {
-      "name": "Gestion de Stock Aziz-Stock",
+      "name": "AzizEdu",
       "isActive": true,
-      "description": "Conception et réalisation d'une application pour la gestion de stock",
-      "highlights": [ "SQL Server", "C#, ASP.NET core 8.0" ] 
-    } 
+      "description": "ERP scolaire SaaS multi-établissements sous Laravel avec isolation des données par école, génération automatisée de contrats et interface trilingue native (Français, Anglais, Arabe RTL).",
+      "highlights": [
+        "Architecture Multi-Tenant sécurisée (Laravel, PHP, MySQL)",
+        "Génération automatisée de contrats enseignants et notes de service",
+        "Support trilingue natif (Français, Anglais, Arabe RTL)"
+      ],
+      "url": "https://github.com/Abdelaziz00235"
+    },
+    {
+      "name": "AzizSaaS",
+      "isActive": true,
+      "description": "Socle technique multi-tenant modulaire pour le déploiement rapide d'applications métiers Cloud avec intégration d'assistants IA et tableaux de bord analytiques.",
+      "highlights": [
+        "Architecture Cloud modulaire et API RESTful",
+        "Intégration d'assistants IA et automatisation UI/UX",
+        "Gestion des abonnements et isolation des données clients"
+      ],
+      "url": "https://github.com/Abdelaziz00235"
+    }
   ]
 }
-
-
-
